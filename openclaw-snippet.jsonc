@@ -1,0 +1,40 @@
+// === openclaw.json snippet para el agente Monad Blitz ===
+// Adaptar según la instancia específica (nombre, tokens de Discord/Telegram)
+// Este es un EJEMPLO — ajustar los valores marcados con [CAMBIAR]
+{
+  "skills": {
+    "entries": {
+      "monad-development": {
+        "enabled": true
+      }
+      // Agregar más skills según necesidad (github, coding-agent, etc.)
+    }
+  },
+  "channels": {
+    "discord": {
+      "enabled": true,
+      "token": "[CAMBIAR — Bot token de Discord]",
+      "guilds": {
+        "1425292423965315084": {
+          "name": "Frutero Club",
+          "channels": {
+            // [CAMBIAR — IDs de los canales que Mel cree para Monad Blitz]
+            // "CHANNEL_ID": { "name": "monad-blitz-general" },
+            // "FORUM_ID": { "name": "monad-blitz-projects" }
+          }
+        }
+      }
+    },
+    "telegram": {
+      "enabled": true,
+      "token": "[CAMBIAR — Bot token de Telegram]"
+    }
+  }
+}
+// NOTA: Cada instancia EC2 necesita:
+// 1. OpenClaw instalado
+// 2. Estos archivos en ~/.openclaw/workspace/
+//    - SOUL.md, AGENTS.md, IDENTITY.md, USER.md, TOOLS.md, HEARTBEAT.md
+// 3. openclaw.json configurado con tokens reales
+// 4. Skill monad-development instalada: clawhub install monad-development
+// 5. Foundry instalado: curl -L https://foundry.paradigm.xyz | bash && foundryup
